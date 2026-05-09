@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ite Ora — Home-Cooked Meals & Private Chef</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="asset/css/style.css">
+</head>
+<body>
+
+<!-- ══════ LOADER ══════ -->
+<div id="loader">
+  <img src="asset/media/newlogo.png" class="loader-logo" alt="Ite Ora"/>
+  <p class="loader-text">Freshly Made With Love</p>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- ══════ NAVBAR ══════ -->
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container-xl">
+    <a class="navbar-brand" href="#">
+      <img src="asset/media/newlogo.png" alt="Ite Ora"/>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#preorder">Preorder</a></li>
+        <li class="nav-item"><a class="nav-link" href="#booking">Private Chef</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item ms-2">
+          <a class="nav-link nav-cta" href="#preorder">Order Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════ HERO ══════ -->
+<section id="hero">
+  <video id="hero-video" autoplay muted loop playsinline poster="asset/media/food3.jpg">
+    <source src="asset/media/hero.mov" type="video/mp4"/>
+    <!-- Fallback -->
+  </video>
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content container text-center">
+    <div class="hero-tag">Lagos — Nigeria</div>
+    <h1 class="hero-title">
+      Home-Cooked<br/>
+      <em>Just Like Mama's</em>
+    </h1>
+    <p class="hero-sub">
+      Freshly prepared Nigerian meals delivered to your door — or let our private chef bring the kitchen to you.
+    </p>
+    <div class="hero-btns d-flex gap-3 justify-content-center flex-wrap">
+      <a href="#preorder" class="btn-ora">Preorder a Meal</a>
+      <a href="#booking" class="btn-ora-outline">Book Private Chef</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ══════ ABOUT ══════ -->
+<section id="about">
+  <div class="container-xl">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal">
+        <div class="about-img-wrap">
+          <img src="asset/media/food6.jpg" alt="Ite Ora Food"/>
+          <div class="about-badge">
+            <strong>25K</strong>
+            <span>Followers</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 offset-lg-1 about-text reveal">
+        <p class="section-tag">Our Story</p>
+        <h2 class="section-title">Cooked with <em>Love</em>,<br/>Served with Pride</h2>
+        <div class="divider"></div>
+        <p class="mb-4">
+          Ite Ora was born from one simple belief — that the best meals are the ones made with intention. We prepare authentic Nigerian home-cooked meals fresh daily, using quality ingredients and the kind of care only a mother's kitchen can inspire.
+        </p>
+        <p class="mb-4">
+          From our signature Jollof Rice and smoky fish bowls to private chef experiences for your most intimate gatherings — every plate tells a story.
+        </p>
+        <div class="row g-3 mt-3">
+          <div class="col-4">
+            <div class="stat-item">
+              <strong>344+</strong>
+              <span>Posts</span>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Fresh Daily</span>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-item">
+              <strong>24hr</strong>
+              <span>Preorder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ PREORDER MENU ══════ -->
+<section id="preorder">
+  <div class="container-xl">
+    <div class="text-center reveal mb-5">
+      <p class="section-tag">Preorder Menu</p>
+      <h2 class="section-title">Choose Your <em>Favourite</em></h2>
+      <div class="divider mx-auto"></div>
+      <p class="text-muted-cream" style="color:rgba(245,237,216,0.6); max-width:500px; margin:0 auto; font-size:0.95rem; line-height:1.8;">
+        All meals are prepared fresh — place your order at least 24 hours in advance. Delivered Lagos-wide.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Item 1 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="menu-card" data-name="Jollof Rice + Spicy Fish" data-price="15000">
+          <span class="badge-new">Bestseller</span>
+          <img src="asset/media/food1.jpg" alt="Jollof Rice"/>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Jollof Rice & Spicy Fish</h3>
+            <p class="menu-card-desc">Party-style Jollof with smoky mackerel, sesame garnish. 1.4L Bowl.</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div class="menu-card-price">₦15,000 <span>/ bowl</span></div>
+              <div class="d-flex align-items-center gap-2">
+                <div class="qty-control">
+                  <button class="qty-btn minus">−</button>
+                  <span class="qty-val">1</span>
+                  <button class="qty-btn plus">+</button>
+                </div>
+                <button class="add-cart-btn"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="menu-card" data-name="Afang Soup + Swallow" data-price="13500">
+          <img src="asset/media/food2.jpg" alt="Afang Soup"/>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Afang Soup & Swallow</h3>
+            <p class="menu-card-desc">Rich Afang with assorted meat, served with pounded yam & fried plantain.</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div class="menu-card-price">₦13,500 <span>/ bowl</span></div>
+              <div class="d-flex align-items-center gap-2">
+                <div class="qty-control">
+                  <button class="qty-btn minus">−</button>
+                  <span class="qty-val">1</span>
+                  <button class="qty-btn plus">+</button>
+                </div>
+                <button class="add-cart-btn"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="menu-card" data-name="Yamdoci Fries Bowl" data-price="13000">
+          <span class="badge-new">Friday Special</span>
+          <img src="asset/media/food3.jpg" alt="Yamdoci Fries"/>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Yamdoci Fries Bowl</h3>
+            <p class="menu-card-desc">Fried yam & plantain tossed in rich tomato sauce, garnished with fish. 1.4L.</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div class="menu-card-price">₦13,000 <span>/ bowl</span></div>
+              <div class="d-flex align-items-center gap-2">
+                <div class="qty-control">
+                  <button class="qty-btn minus">−</button>
+                  <span class="qty-val">1</span>
+                  <button class="qty-btn plus">+</button>
+                </div>
+                <button class="add-cart-btn"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="menu-card" data-name="Nigerian Spaghetti & Chicken" data-price="12000">
+          <img src="asset/media/food4.jpg" alt="Spaghetti"/>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Nigerian Spaghetti & Chicken</h3>
+            <p class="menu-card-desc">Smoky tomato spaghetti with spicy chicken, beef & basil garnish. Comfort in a pack.</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div class="menu-card-price">₦12,000 <span>/ pack</span></div>
+              <div class="d-flex align-items-center gap-2">
+                <div class="qty-control">
+                  <button class="qty-btn minus">−</button>
+                  <span class="qty-val">1</span>
+                  <button class="qty-btn plus">+</button>
+                </div>
+                <button class="add-cart-btn"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="menu-card" data-name="Egg Sauce + Boiled Yam" data-price="10500">
+          <img src="asset/media/food5.jpg" alt="Egg Sauce"/>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Egg Sauce + Boiled Yam</h3>
+            <p class="menu-card-desc">Spiced scrambled egg sauce with boiled yam & ripe plantain. Classic comfort.</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div class="menu-card-price">₦10,500 <span>/ plate</span></div>
+              <div class="d-flex align-items-center gap-2">
+                <div class="qty-control">
+                  <button class="qty-btn minus">−</button>
+                  <span class="qty-val">1</span>
+                  <button class="qty-btn plus">+</button>
+                </div>
+                <button class="add-cart-btn"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 6 - Bulk -->
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="menu-card" data-name="Bulk Order / Catering Pack" data-price="45000">
+          <span class="badge-new">🏆 Catering</span>
+          <img src="asset/media/food6.jpg" alt="Bulk Order"/>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Bulk Order / Catering</h3>
+            <p class="menu-card-desc">Feeds 5–8 people. Choose any 2 combos. 24hr preorder required. Perfect for events.</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div class="menu-card-price">₦45,000 <span>/ pack</span></div>
+              <div class="d-flex align-items-center gap-2">
+                <div class="qty-control">
+                  <button class="qty-btn minus">−</button>
+                  <span class="qty-val">1</span>
+                  <button class="qty-btn plus">+</button>
+                </div>
+                <button class="add-cart-btn"><i class="bi bi-bag-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Delivery note -->
+    <div class="text-center mt-5 reveal">
+      <div class="alert-ora alert d-inline-flex align-items-center gap-2 px-4 py-3">
+        <i class="bi bi-clock" style="color:var(--amber)"></i>
+        All orders require 24-hour preorder. Lagos delivery only. Pay on delivery or bank transfer.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ PRIVATE CHEF BOOKING ══════ -->
+<section id="booking">
+  <div class="container-xl">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5 reveal">
+        <p class="section-tag">Exclusive Experience</p>
+        <h2 class="section-title">Book a <em>Private</em><br/>Chef Experience</h2>
+        <div class="divider"></div>
+        <p style="color:rgba(245,237,216,0.7); line-height:1.85; margin-bottom:2rem;">
+          The CEO of Ite Ora personally caters for private cooking, intimate dining, and special occasions. A premium experience curated entirely around you — in your space, on your terms.
+        </p>
+        <div class="d-flex flex-column gap-3">
+          <div class="d-flex align-items-center gap-3">
+            <div style="width:42px;height:42px;border:1px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--amber);">
+              <i class="bi bi-person-check"></i>
+            </div>
+            <div>
+              <div style="font-size:0.82rem;font-weight:600;color:var(--cream);">Personalized Menu</div>
+              <div style="font-size:0.78rem;color:rgba(245,237,216,0.5);">Choose your exact combos & portions</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <div style="width:42px;height:42px;border:1px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--amber);">
+              <i class="bi bi-house-heart"></i>
+            </div>
+            <div>
+              <div style="font-size:0.82rem;font-weight:600;color:var(--cream);">At Your Location</div>
+              <div style="font-size:0.78rem;color:rgba(245,237,216,0.5);">Home, office, venue — we come to you</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <div style="width:42px;height:42px;border:1px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--amber);">
+              <i class="bi bi-calendar-check"></i>
+            </div>
+            <div>
+              <div style="font-size:0.82rem;font-weight:600;color:var(--cream);">Advance Booking Required</div>
+              <div style="font-size:0.78rem;color:rgba(245,237,216,0.5);">Minimum 48 hours notice for private sessions</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal">
+        <div class="booking-card">
+          <h4 style="font-family:var(--serif);font-size:1.4rem;color:var(--cream);margin-bottom:1.8rem;">Reserve Your Experience</h4>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Your Full Name</label>
+              <input type="text" class="form-control" placeholder="e.g. Amara Okafor"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+234 xxx xxx xxxx"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="you@example.com"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Event Date</label>
+              <input type="date" class="form-control"/>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Event Address</label>
+              <input type="text" class="form-control" placeholder="Full address incl. LGA, Lagos"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Number of Guests</label>
+              <select class="form-select">
+                <option>1 – 3 guests</option>
+                <option>4 – 6 guests</option>
+                <option>7 – 10 guests</option>
+                <option>10 – 20 guests</option>
+                <option>20+ guests (custom quote)</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Occasion Type</label>
+              <select class="form-select">
+                <option>Intimate Dinner</option>
+                <option>Birthday Celebration</option>
+                <option>Date Night</option>
+                <option>Corporate Lunch</option>
+                <option>Family Gathering</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label mb-2">Select Food Combos (multi-select)</label>
+              <div class="food-combo-grid">
+                <div>
+                  <input type="checkbox" class="combo-check" id="c1"/>
+                  <label class="combo-label" for="c1">🍚 Jollof Rice + Fish — ₦15K</label>
+                </div>
+                <div>
+                  <input type="checkbox" class="combo-check" id="c2"/>
+                  <label class="combo-label" for="c2">🥘 Afang Soup + Swallow — ₦13.5K</label>
+                </div>
+                <div>
+                  <input type="checkbox" class="combo-check" id="c3"/>
+                  <label class="combo-label" for="c3">🍟 Yamdoci Fries Bowl — ₦13K</label>
+                </div>
+                <div>
+                  <input type="checkbox" class="combo-check" id="c4"/>
+                  <label class="combo-label" for="c4">🍝 Spaghetti & Chicken — ₦12K</label>
+                </div>
+                <div>
+                  <input type="checkbox" class="combo-check" id="c5"/>
+                  <label class="combo-label" for="c5">🥚 Egg Sauce + Yam — ₦10.5K</label>
+                </div>
+                <div>
+                  <input type="checkbox" class="combo-check" id="c6"/>
+                  <label class="combo-label" for="c6">🍽️ Custom Menu (discuss)</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Special Requests / Dietary Notes</label>
+              <textarea class="form-control" rows="3" placeholder="Allergies, preferences, or special instructions..."></textarea>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label mb-2">Preferred Payment</label>
+              <div class="payment-tabs" id="payTabs">
+                <button class="pay-tab active" data-pay="bank">
+                  <i class="bi bi-bank me-1"></i> Bank Transfer
+                </button>
+                <button class="pay-tab" data-pay="card">
+                  <i class="bi bi-credit-card me-1"></i> Card (Paystack)
+                </button>
+                <button class="pay-tab" data-pay="cod">
+                  <i class="bi bi-cash me-1"></i> Pay On Day
+                </button>
+              </div>
+              <div id="pay-bank" class="pay-panel">
+                <div class="alert-ora alert px-3 py-2">
+                  <small><strong>Account:</strong> Ite Ora Ltd &nbsp;|&nbsp; <strong>Bank:</strong> Zenith Bank PLC &nbsp;|&nbsp; <strong>Acct No:</strong> 1210505708</small>
+                </div>
+              </div>
+              <div id="pay-card" class="pay-panel d-none">
+                <div class="alert-ora alert px-3 py-2">
+                  <small>Secure card payment via Paystack will be activated on booking confirmation. A payment link will be sent to your email.</small>
+                </div>
+              </div>
+              <div id="pay-cod" class="pay-panel d-none">
+                <div class="alert-ora alert px-3 py-2">
+                  <small>50% deposit required to confirm booking. Balance payable on the day of service.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 mt-2">
+              <button class="btn-ora w-100" id="bookingSubmit" style="font-size:0.9rem; padding:1rem;">
+                <i class="bi bi-calendar2-check me-2"></i>Request Booking
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ GALLERY ══════ -->
+<section id="gallery">
+  <div class="container-xl">
+    <div class="text-center reveal mb-5">
+      <p class="section-tag">From Our Kitchen</p>
+      <h2 class="section-title">A Feast for <em>the Eyes</em></h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">
+        <img src="asset/media/food1.jpg" alt="Jollof Rice"/>
+        <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="asset/media/food2.jpg" alt="Afang Soup"/>
+        <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="asset/media/food3.jpg" alt="Yamdoci Bowl"/>
+        <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="asset/media/food4.jpg" alt="Spaghetti"/>
+        <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="asset/media/food5.jpg" alt="Egg Sauce"/>
+        <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="asset/media/food6.jpg" alt="Ite Ora Plate"/>
+        <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ REVIEWS ══════ -->
+<section id="reviews">
+  <div class="container-xl">
+    <div class="text-center reveal mb-5">
+      <p class="section-tag">Client Love</p>
+      <h2 class="section-title">What Our <em>Customers</em> Say</h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The Jollof Rice tasted exactly like my grandmother's. I cried a little. Worth every kobo!"</p>
+          <p class="review-author">— Chidinma A., Lekki</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Booked the private chef for my wife's birthday. She was blown away. The Afang was out of this world."</p>
+          <p class="review-author">— Emeka O., Victoria Island</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"My office bulk order arrived hot and beautifully packaged. Everyone kept asking who cooked. ITE ORA 🔥"</p>
+          <p class="review-author">— Temi B., Ikeja</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ FOOTER ══════ -->
+<footer>
+  <div class="container-xl">
+    <div class="row g-5">
+      <div class="col-md-4">
+        <div class="footer-logo">
+          <img src="asset/media/newlogo.png" alt="Ite Ora"/>
+        </div>
+        <p class="footer-desc">Home-cooked meals, just like mama's. Bowls, bulk orders, catering & private chef experiences — Lagos only.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/ite_ora" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/2349070714274" target="_blank"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.youtube.com/@Officiacici" target="_blank"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-md-2">
+        <p class="footer-title">Menu</p>
+        <ul class="footer-links">
+          <li><a href="#preorder">Jollof Rice</a></li>
+          <li><a href="#preorder">Afang Soup</a></li>
+          <li><a href="#preorder">Yamdoci Fries</a></li>
+          <li><a href="#preorder">Spaghetti</a></li>
+          <li><a href="#preorder">Bulk Orders</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2">
+        <p class="footer-title">Services</p>
+        <ul class="footer-links">
+          <li><a href="#preorder">Preorder</a></li>
+          <li><a href="#booking">Private Chef</a></li>
+          <li><a href="#booking">Catering</a></li>
+          <li><a href="#booking">Date Night</a></li>
+          <li><a href="#booking">Corporate</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <p class="footer-title">Get In Touch</p>
+        <p style="font-size:0.85rem;color:rgba(245,237,216,0.5);line-height:1.8;margin-bottom:1.2rem;">
+          <i class="bi bi-telephone me-2" style="color:var(--amber)"></i>+234 907 071 4274<br/>
+          <i class="bi bi-envelope me-2" style="color:var(--amber)"></i>iteora500@gmail.com<br/>
+          <i class="bi bi-geo-alt me-2" style="color:var(--amber)"></i>Lagos, Nigeria
+        </p>
+        <a href="https://wa.me/2349070714274" target="_blank" class="footer-whatsapp">
+          <i class="bi bi-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+      <span>© 2025 Ite Ora. All rights reserved.</span>
+      <span>Built with ❤️ by <a href="https://giantpro.vercel.app" target="_blank" style="color:var(--amber);text-decoration:none;">PixelReach</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════ CART FLOAT ══════ -->
+<div id="cart-float" data-bs-toggle="modal" data-bs-target="#cartModal">
+  <i class="bi bi-bag"></i>
+  <div id="cart-count">0</div>
+</div>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/2349070714274" id="wa-float" target="_blank">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- Toast -->
+<div id="toast"><i class="bi bi-check-circle-fill"></i><span id="toast-msg">Added to bag!</span></div>
+
+<!-- ══════ CART MODAL ══════ -->
+<div class="modal fade" id="cartModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header px-4 pt-4 pb-3">
+        <h5 class="modal-title">Your Order Bag</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body px-4" id="cartBody">
+        <p style="color:rgba(245,237,216,0.4);font-size:0.9rem;text-align:center;padding:2rem 0;">Your bag is empty. Add something delicious!</p>
+      </div>
+      <div class="modal-footer flex-column px-4 pb-4 gap-3" id="cartFooter" style="display:none!important">
+        <div class="cart-total w-100">
+          <span>Total</span>
+          <span id="cartTotal">₦0</span>
+        </div>
+        <div class="w-100">
+          <label class="form-label">Delivery Address</label>
+          <input type="text" class="form-control mb-2" placeholder="Your delivery address, Lagos"/>
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control mb-3" placeholder="+234 xxx xxx xxxx"/>
+          <div class="payment-tabs" id="cartPayTabs">
+            <button class="pay-tab active" data-pay="bank2">🏦 Bank Transfer</button>
+            <button class="pay-tab" data-pay="card2">💳 Card</button>
+          </div>
+          <div id="pay-bank2" class="pay-panel">
+            <div class="alert-ora alert px-3 py-2 mb-0">
+              <small><strong>Zenith Bank PLC</strong> — Ite Ora Ltd — 1210505708</small>
+            </div>
+          </div>
+          <div id="pay-card2" class="pay-panel d-none">
+            <div class="alert-ora alert px-3 py-2 mb-0">
+              <small>Paystack link will be sent to your WhatsApp after order placement.</small>
+            </div>
+          </div>
+        </div>
+        <button class="btn-ora w-100" id="placeOrder" style="font-size:0.9rem;padding:1rem;">
+          <i class="bi bi-bag-check me-2"></i>Place Order
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════ BOOKING SUCCESS MODAL ══════ -->
+<div class="modal fade" id="successModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-sm">
+    <div class="modal-content text-center p-4">
+      <div style="font-size:3rem;margin-bottom:1rem;">🍽️</div>
+      <h5 style="font-family:var(--serif);color:var(--cream);font-size:1.6rem;">Booking Received!</h5>
+      <p style="color:rgba(245,237,216,0.6);font-size:0.85rem;margin:1rem 0;">
+        Thank you! We'll reach out via WhatsApp or email within 24 hours to confirm your private chef experience.
+      </p>
+      <a href="https://wa.me/2349070714274" target="_blank" class="btn-ora d-block" style="font-size:0.82rem;padding:0.8rem;">
+        <i class="bi bi-whatsapp me-2"></i>Chat with Us on WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Three.js -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<!-- GSAP -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+<script src="asset/js/script.js"></script>
+</body>
+</html>
